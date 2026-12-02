@@ -42,7 +42,7 @@ ARG UV_VERSION=0.12.6 # github-releases/astral-sh/uv
 # Public cloud CLIs
 ARG HCLOUD_VERSION=1.62.0 # github-releases/hetznercloud/cli
 ARG HETZNER_K3S_VERSION=2.5.0 # github-releases/vitobotta/hetzner-k3s
-ARG STACKIT_CLI_VERSION=0.66.0 # github-releases/stackitcloud/stackit-cli
+ARG STACKIT_CLI_VERSION=0.78.1 # github-releases/stackitcloud/stackit-cli
 ARG AZURE_CLI_VERSION=2.87.0 # github-releases/azure/azure-cli
 ARG COPILOT_CLI_VERSION=1.0.54 # github-releases/github/copilot-cli
 
@@ -89,7 +89,7 @@ RUN ARCH=$(cat /tmp/arch) && ARCH_ALT=$(cat /tmp/arch_alt) && mkdir -p /tmp/down
     dpkg -i docker-cli.deb && \
     # Stackit CLI
     echo "Installing stackit-cli for $ARCH" && mkdir -p ../stackit-cli && cd ../stackit-cli && \
-    curl -fsSL -o stackit-cli.deb https://github.com/stackitcloud/stackit-cli/releases/download/v${STACKIT_CLI_VERSION}/stackit_${STACKIT_CLI_VERSION}_linux_${ARCH}.deb && \
+    curl -fsSL -o stackit-cli.deb https://github.com/stackitcloud/stackit-cli/releases/download/v${STACKIT_CLI_VERSION}/stackit-cli_${STACKIT_CLI_VERSION}_linux_${ARCH}.deb && \
     dpkg -i stackit-cli.deb && \
     # Copilot CLI
     echo "Installing copilot-cli for $ARCH" && mkdir -p ../copilot-cli && cd ../copilot-cli && \
