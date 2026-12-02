@@ -89,7 +89,7 @@ RUN ARCH=$(cat /tmp/arch) && ARCH_ALT=$(cat /tmp/arch_alt) && mkdir -p /tmp/down
     dpkg -i docker-cli.deb && \
     # Stackit CLI
     echo "Installing stackit-cli for $ARCH" && mkdir -p ../stackit-cli && cd ../stackit-cli && \
-    curl -fsSL -o stackit-cli.deb https://github.com/stackitcloud/stackit-cli/releases/download/v${STACKIT_CLI_VERSION}/stackit-cli_${STACKIT_CLI_VERSION}_linux_${ARCH}.deb && \
+    curl -fsSL -o stackit-cli.deb https://github.com/stackitcloud/stackit-cli/releases/download/v${STACKIT_CLI_VERSION}/stackit_${STACKIT_CLI_VERSION}_linux_${ARCH}.deb && \
     dpkg -i stackit-cli.deb && \
     # Copilot CLI
     echo "Installing copilot-cli for $ARCH" && mkdir -p ../copilot-cli && cd ../copilot-cli && \
