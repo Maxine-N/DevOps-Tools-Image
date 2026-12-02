@@ -161,10 +161,6 @@ RUN ARCH=$(cat /tmp/arch) && ARCH_ALT=$(cat /tmp/arch_alt) && mkdir -p /tmp/down
     curl -fsSL -o uv.tar.gz https://github.com/astral-sh/uv/releases/download/${UV_VERSION}/uv-${ARCH_ALT}-unknown-linux-gnu.tar.gz && \
     tar -xzf uv.tar.gz && mv uv-${ARCH_ALT}-unknown-linux-gnu/uv uv-${ARCH_ALT}-unknown-linux-gnu/uvx /usr/local/bin/ && \
     chmod +x /usr/local/bin/uv /usr/local/bin/uvx && \
-    # MinIO client
-    echo "Installing mc for $ARCH" && mkdir -p ../minio && cd ../minio && \
-    curl -fsSL -o mc https://dl.min.io/client/mc/release/linux-${ARCH}/mc && \
-    mv mc /usr/local/bin/mc && chmod +x /usr/local/bin/mc && \
     # Kind
     echo "Installing kind for $ARCH" && mkdir -p ../kind && cd ../kind && \
     curl -fsSL -o kind https://kind.sigs.k8s.io/dl/${KIND_VERSION}/kind-linux-${ARCH} && \
