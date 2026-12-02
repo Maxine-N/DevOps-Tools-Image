@@ -40,11 +40,11 @@ ARG SOPS_VERSION=3.9.4 # github-releases/getsops/sops
 ARG UV_VERSION=0.12.6 # github-releases/astral-sh/uv
 
 # Public cloud CLIs
-ARG HCLOUD_VERSION=1.62.0 # github-releases/hetznercloud/cli
-ARG HETZNER_K3S_VERSION=2.5.0 # github-releases/vitobotta/hetzner-k3s
+ARG HCLOUD_VERSION=1.72.0 # github-releases/hetznercloud/cli
+ARG HETZNER_K3S_VERSION=2.18.1 # github-releases/vitobotta/hetzner-k3s
 ARG STACKIT_CLI_VERSION=0.78.1 # github-releases/stackitcloud/stackit-cli
-ARG AZURE_CLI_VERSION=2.87.0 # github-releases/azure/azure-cli
-ARG COPILOT_CLI_VERSION=1.0.54 # github-releases/github/copilot-cli
+ARG AZURE_CLI_VERSION=2.94.0 # github-releases/azure/azure-cli
+ARG COPILOT_CLI_VERSION=1.0.118 # github-releases/github/copilot-cli
 
 # Ansible Galaxy
 ARG ANSIBLE_COMMUNITY_GENERAL_VERSION=9.1.0
