@@ -72,6 +72,8 @@ Sourcing `~/.zsh_completion` can of course also be automated by including it in 
 ## Multi-Architecture Support
 This Docker image now supports both **AMD64 (x86-64)** and **ARM64 (Apple Silicon)** architectures. The Dockerfile automatically detects the target platform and downloads the correct binaries for your architecture.
 
+The publishing workflow builds each architecture on a native GitHub-hosted runner and combines the images under the same tags. Pull requests build both architectures without pushing. The digest and manifest scripts are in [`.github/scripts/docker-publish/`](.github/scripts/docker-publish/).
+
 ### Building for Different Architectures
 The `docker-compose.yaml` file is configured to support multi-platform builds using Docker BuildX:
 
